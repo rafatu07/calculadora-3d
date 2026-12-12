@@ -1,5 +1,5 @@
 /* Service worker da Calculadora 3D: guarda o app e os arquivos estáticos para abrir offline. */
-var VERSAO = "calc3d-v1";
+var VERSAO = "calc3d-v2";
 var CACHE_APP = VERSAO + "-app";
 var CACHE_ESTATICO = VERSAO + "-estatico";
 var BASE = ["/", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/icon-maskable-192.png", "/icons/icon-maskable-512.png", "/icons/apple-touch-icon.png"];
